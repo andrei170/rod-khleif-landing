@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bootcamp Funnel Install - Rod Khleif, Lifetime Cash Flow</title>
+<meta name="description" content="A funnel-infrastructure install for the Multifamily Bootcamp and the Warrior Program. VSL above the registration form. Readiness scorecard. Post-Bootcamp Warrior application sequence. Built by AG1 Consulting on top of Rod Khleif's existing offer ladder.">
+<meta name="theme-color" content="#050506">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Bootcamp Funnel Install - Rod Khleif">
+<meta property="og:description" content="Five funnel layers built on top of the existing offer ladder. No new product. No new tier. The pipeline that connects the audience to the Bootcamp and the Warrior Program.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://andrei170.github.io/rod-khleif-landing/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  :root{--bg-deep:#050506;--bg-elev:#0e0e10;--bg-card:rgba(20,20,24,0.68);--accent:#c9973a;--accent-bright:#e2b96a;--gold:#c9973a;--gold-bright:#e2b96a;--text-primary:#f8f3e8;--text-secondary:#a69885;--text-muted:#6c685f;--border:rgba(201,151,58,0.16);--border-strong:rgba(201,151,58,0.4);--accent-soft:rgba(201,151,58,0.08);--gold-soft:rgba(201,151,58,0.08)}
+  html{scroll-behavior:smooth}
+  body{font-family:'Inter',-apple-system,sans-serif;background:var(--bg-deep);color:var(--text-primary);line-height:1.6;overflow-x:hidden}
+  body::before{content:'';position:fixed;inset:0;background:radial-gradient(circle at 12% 4%,rgba(201,151,58,0.09),transparent 48%),radial-gradient(circle at 88% 92%,rgba(201,151,58,0.05),transparent 48%);pointer-events:none;z-index:0}
+  .container{max-width:1100px;margin:0 auto;padding:0 28px;position:relative;z-index:1;text-align:center}
+  .container-narrow{max-width:780px;margin:0 auto;padding:0 28px;position:relative;z-index:1;text-align:center}
+  h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;letter-spacing:-0.01em;line-height:1.15}
+  nav{position:fixed;top:0;left:0;right:0;padding:16px 0;background:rgba(5,5,6,0.9);backdrop-filter:blur(18px);border-bottom:1px solid var(--border);z-index:100}
+  .nav-inner{display:flex;justify-content:space-between;align-items:center;max-width:1100px;margin:0 auto;padding:0 28px}
+  .logo{font-family:'Cormorant Garamond',serif;font-size:21px;font-weight:600;letter-spacing:0.04em;color:var(--gold)}
+  .nav-cta{padding:10px 22px;background:var(--accent);color:var(--bg-deep);border-radius:2px;font-size:12px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;text-decoration:none;transition:all 0.3s ease}
+  .nav-cta:hover{background:var(--accent-bright)}
+  .hero{padding:130px 0 50px;text-align:center}
+  .eyebrow{display:inline-block;padding:8px 18px;background:var(--accent-soft);border:1px solid var(--border-strong);border-radius:100px;font-size:11px;font-weight:500;letter-spacing:0.18em;text-transform:uppercase;color:var(--gold-bright);margin-bottom:28px}
+  .hero h1{font-size:clamp(38px,5.5vw,68px);line-height:1.1;margin:0 auto 20px;max-width:900px;text-align:center;text-wrap:balance}
+  .hero h1 em{color:var(--gold);font-style:italic;font-weight:400}
+  .hero-sub{font-size:18px;color:var(--text-secondary);max-width:720px;margin:0 auto 32px;line-height:1.65;text-align:center;text-wrap:pretty}
+  .hero-meta{text-align:center;margin:0 auto 40px;font-size:12px;letter-spacing:0.16em;text-transform:uppercase;color:var(--text-muted)}
+  .hero-meta span{margin:0 14px}
+  .video-label{text-align:center;font-size:11px;letter-spacing:0.16em;text-transform:uppercase;color:var(--gold);margin-bottom:14px}
+  .video-wrap{position:relative;padding-bottom:56.25%;margin:0 auto 14px;max-width:880px;border-radius:6px;overflow:hidden;border:1px solid var(--border-strong);box-shadow:0 30px 80px rgba(0,0,0,0.65);background:linear-gradient(135deg,#15121c,#050506)}
+  .video-wrap iframe{position:absolute;top:0;left:0;width:100%;height:100%;border:0}
+  .video-note{font-size:12px;color:var(--text-muted);font-style:italic;letter-spacing:0.04em;margin:0 auto 32px;max-width:720px;line-height:1.55}
+  div[data-tf-live]{min-height:600px}
+  .typeform-iframe{width:100%;height:660px;border:0;border-radius:4px;display:block;background:var(--bg-elev)}
+  .cta-primary{display:inline-block;padding:18px 44px;background:var(--accent);color:var(--bg-deep);border-radius:3px;font-size:14px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;text-decoration:none;transition:all 0.3s ease;box-shadow:0 12px 30px rgba(201,151,58,0.32)}
+  .cta-primary:hover{background:var(--accent-bright);transform:translateY(-2px)}
+  .cta-secondary{display:inline-block;margin-left:18px;padding:18px 36px;background:transparent;color:var(--gold);border:1px solid var(--border-strong);border-radius:3px;font-size:13px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;text-decoration:none;transition:all 0.3s ease}
+  .cta-secondary:hover{background:var(--gold-soft);border-color:var(--gold)}
+  section{padding:80px 0}
+  .section-eyebrow{font-size:11px;font-weight:500;letter-spacing:0.22em;text-transform:uppercase;color:var(--gold);margin-bottom:18px;text-align:center}
+  .section-title{font-size:clamp(32px,4.5vw,52px);margin-bottom:18px;text-align:center}
+  .section-title em{color:var(--gold);font-style:italic;font-weight:400}
+  .section-intro{font-size:17px;color:var(--text-secondary);max-width:720px;margin:0 auto 56px;line-height:1.65;text-align:center}
+  .section-intro em{color:var(--gold);font-style:italic}
+  .who-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;max-width:1000px;margin:0 auto}
+  @media(max-width:760px){.who-grid{grid-template-columns:1fr}}
+  .who-card{padding:36px 28px;background:var(--bg-card);border:1px solid var(--border);border-radius:3px;text-align:left}
+  .who-card .num{font-family:'Cormorant Garamond',serif;font-size:48px;color:var(--gold);font-weight:600;line-height:1;margin-bottom:12px}
+  .who-card h3{font-size:21px;margin-bottom:12px;color:var(--text-primary)}
+  .who-card p{color:var(--text-secondary);font-size:14px;line-height:1.7}
+  .pillar-list{max-width:880px;margin:0 auto}
+  .pillar{padding:36px 32px;background:var(--bg-card);border:1px solid var(--border);border-radius:3px;margin-bottom:18px;text-align:left}
+  .pillar .pillar-num{font-family:'Cormorant Garamond',serif;font-size:14px;color:var(--gold);text-transform:uppercase;letter-spacing:0.16em;margin-bottom:10px;font-weight:600}
+  .pillar h3{font-size:26px;margin-bottom:14px;color:var(--text-primary)}
+  .pillar .outcome{font-family:'Cormorant Garamond',serif;font-size:20px;color:var(--gold-bright);font-style:italic;line-height:1.4;margin-bottom:14px}
+  .pillar p{color:var(--text-secondary);font-size:15px;line-height:1.7}
+  .work-note{margin:48px auto 0;padding:24px 28px;max-width:780px;text-align:center;font-style:italic;color:var(--text-secondary);font-size:15px;line-height:1.7;border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+  .founder-block{display:flex;flex-direction:column;gap:36px;max-width:880px;margin:0 auto;align-items:center}
+  .founder-text{width:100%;text-align:left}
+  .founder-text .name-loc{font-size:13px;color:var(--gold);letter-spacing:0.12em;text-transform:uppercase;margin-bottom:14px}
+  .founder-text h3{font-size:32px;margin-bottom:18px}
+  .founder-text .key-quote{font-family:'Cormorant Garamond',serif;font-size:24px;color:var(--text-primary);font-style:italic;line-height:1.4;margin-bottom:24px;padding:18px 22px;border-left:3px solid var(--accent);background:var(--accent-soft)}
+  .founder-text .key-quote em{color:var(--gold);font-style:italic}
+  .founder-text p{color:var(--text-secondary);font-size:15px;line-height:1.75;margin-bottom:14px}
+  .founder-text .key-statement{font-weight:600;color:var(--text-primary);font-size:16px;margin:18px 0;line-height:1.6}
+  .founder-text ul{list-style:none;padding:0;margin:18px 0 0 0}
+  .founder-text li{padding:6px 0;color:var(--text-secondary);font-size:14px;border-bottom:1px solid var(--border)}
+  .founder-text li:last-child{border-bottom:0}
+  .founder-text li::before{content:"\00B7";color:var(--gold);margin-right:10px;font-weight:bold}
+  .founder-text .trust-badge{display:inline-block;margin-top:20px;padding:8px 14px;background:var(--gold-soft);border:1px solid var(--border-strong);border-radius:100px;font-size:12px;color:var(--gold-bright);letter-spacing:0.08em}
+  .receipts-wall{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;max-width:1080px;margin:0 auto}
+  @media(max-width:760px){.receipts-wall{grid-template-columns:1fr}}
+  .receipt{padding:28px 24px;background:var(--bg-card);border:1px solid var(--border);border-radius:3px;font-style:italic;color:var(--text-secondary);font-size:14px;line-height:1.65;text-align:left}
+  .receipt .name{display:block;margin-top:14px;font-style:normal;color:var(--gold);font-size:13px;letter-spacing:0.06em;font-weight:600}
+  .receipts-note{text-align:center;margin-top:36px;font-size:13px;color:var(--text-muted);font-style:italic;max-width:680px;margin-left:auto;margin-right:auto;line-height:1.7}
+  .faq{max-width:780px;margin:0 auto;text-align:left}
+  .faq-item{padding:26px 0;border-bottom:1px solid var(--border)}
+  .faq-item h3{font-size:20px;margin-bottom:12px;color:var(--text-primary)}
+  .faq-item p{color:var(--text-secondary);font-size:15px;line-height:1.7}
+  .form-frame{max-width:680px;margin:0 auto;padding:40px;border:1px solid var(--border-strong);border-radius:6px;background:var(--bg-elev);box-shadow:0 30px 80px rgba(0,0,0,0.55);text-align:center}
+  .form-frame h3{font-size:26px;margin-bottom:8px;text-align:center}
+  .form-frame p{color:var(--text-secondary);font-size:14px;text-align:center;margin-bottom:24px}
+  .final-cta-section{text-align:center;padding:100px 0}
+  .final-cta-section h2{font-size:clamp(32px,4vw,46px);margin-bottom:24px;max-width:820px;margin-left:auto;margin-right:auto}
+  .final-cta-section h2 em{color:var(--gold);font-style:italic;font-weight:400}
+  .final-cta-section p{font-size:17px;color:var(--text-secondary);max-width:600px;margin:0 auto 36px;line-height:1.65}
+  .final-cta-section .tagline{margin-top:48px;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:24px;color:var(--text-primary)}
+  .application-note{font-size:13px;color:var(--text-muted);margin-top:18px;letter-spacing:0.06em;font-style:italic}
+  footer{padding:40px 0;border-top:1px solid var(--border);text-align:center;color:var(--text-muted);font-size:13px}
+  footer .footer-meta{font-size:12px;letter-spacing:0.04em}
+  footer .footer-disclaimer{margin-top:14px;font-size:11px;color:var(--text-muted);font-style:italic;max-width:720px;margin-left:auto;margin-right:auto;line-height:1.6}
+</style>
+</head>
+<body>
+<nav>
+<div class="nav-inner">
+<div class="logo">Bootcamp Funnel Install</div>
+<a href="#enrol" class="nav-cta">Start Build</a>
+</div>
+</nav>
+
+<section class="hero">
+<div class="container">
+<div class="eyebrow">A Funnel-Infrastructure Install For Rod Khleif &middot; By AG1 Consulting</div>
+<h1>The Bootcamp and the Warrior Program are loaded. <em>The pipeline that connects the audience to them is the build.</em></h1>
+<p class="hero-sub">Five funnel layers on top of the existing offer ladder. A VSL above the Bootcamp registration form. A readiness scorecard between TOFU traffic and the seat. A post-Bootcamp Warrior application sequence. Five dedicated TOFU pages with segmented nurture. Three traffic-source landing pages tagged at the door. No new product. No new tier.</p>
+<p class="hero-meta"><span>5 Funnel Layers</span>&middot;<span>21-Day Parallel Install</span>&middot;<span>Plugs Into Existing Ladder</span></p>
+<div class="video-label">Why 2026 Is The Year To Tighten The Funnel</div>
+<div class="video-wrap" id="hero-video">
+<iframe src="https://www.youtube.com/embed/78AHQzA3qW8?rel=0" title="Rod Khleif - Multifamily Real Estate: Why 2026 Will Be a HUGE Year for Buyers" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+<p class="video-note">Rod on the 2026 multifamily macro window. Pulled from his own Lifetime Cash Flow channel. The Bootcamp VSL we script and Rod records replaces this embed on day one of the install, sitting above the /bootcamp/ registration form.</p>
+<a href="#enrol" class="cta-primary">Start The Install</a>
+</div>
+</section>
+
+<section>
+<div class="container">
+<div class="section-eyebrow">Who This Is For</div>
+<h2 class="section-title">If you have the audience and the offer ladder, <em>and the layer in between is doing the work alone.</em></h2>
+<div class="who-grid">
+<div class="who-card">
+<div class="num">01</div>
+<h3>The Bootcamp Pipeline</h3>
+<p>The June 13-14, 2026 virtual Bootcamp has the panel, the testimonials, the alumni door counts on the page. What it does not have above the form is a Rod-on-camera pre-frame. Cold traffic from the podcast registers without ever being walked through what the room covers, who it is for, and why the ticket pays itself back.</p>
+</div>
+<div class="who-card">
+<div class="num">02</div>
+<h3>The Warrior Application Track</h3>
+<p>Live-event conversion sits in the single-digit to low double-digit band by category benchmarks. The remaining attendees were in the room, saw the panel, watched a Warrior raise their hand. They are the warmest list on the property. There is no 14-day post-Bootcamp sequence routing them to the application gate.</p>
+</div>
+<div class="who-card">
+<div class="num">03</div>
+<h3>The Free-Magnet Stack</h3>
+<p>Five magnets sit on the homepage tile grid. Cap Rate Calculator, Due Diligence Guide, Syndication Guide, Glossary, Goal Setting Workshop. Each one signals a different operator stage. All five currently route opt-ins into the same broadcast list. The strongest signal the audience volunteers is currently flattened on arrival.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section style="background:linear-gradient(180deg,transparent,rgba(201,151,58,0.05),transparent)">
+<div class="container">
+<div class="section-eyebrow">The Work</div>
+<h2 class="section-title">Five layers. <em>One install window.</em></h2>
+<p class="section-intro">No new product. No new tier. Each layer plugs into a rung of the existing ladder. The catalog below is what gets built, where it plugs in, and the install window per layer.</p>
+<div class="pillar-list">
+<div class="pillar">
+<div class="pillar-num">Layer 01 &middot; Bootcamp VSL</div>
+<h3>The 9-to-12-minute pre-frame above the registration form</h3>
+<p class="outcome">By the end of week 2, a Rod-recorded VSL sits above the /bootcamp/ form, walking cold podcast traffic through what the room covers, who it is for, and why the seat pays itself back before they ever see the ticket price.</p>
+<p>Storyboard, hooks, proof beats, and the CTA scripted to Rod's voice. Recording direction kept to shoulders-up, single-camera, the same room the podcast runs from. Embedded above the form. Install window: 14 days script-to-publish if Rod records inside 72 hours of script approval. Plugs into: Multifamily Bootcamp June 13-14, 2026.</p>
+</div>
+<div class="pillar">
+<div class="pillar-num">Layer 02 &middot; Readiness Scorecard</div>
+<h3>A 60-second routing layer between TOFU traffic and the Bootcamp seat</h3>
+<p class="outcome">By the end of week 1, a Typeform scorecard with conditional logic is live, scoring capital, timeline, current portfolio, and W2 status, then routing each opt-in into one of three downstream sequences matched to where the operator actually is.</p>
+<p>Scoring rubric tied to a GHL workflow. Three distinct post-completion email sequences (mindset-stage to Goal Setting, capital-ready to Bootcamp, mid-portfolio to direct Warrior). Embedded on /scorecard and linked from podcast outros, the IG bio, YouTube end-screens, the homepage hero, and inside the five magnet sequences. Install window: 7 days build-to-live. Plugs into: Bootcamp + Warrior + all five magnets.</p>
+</div>
+<div class="pillar">
+<div class="pillar-num">Layer 03 &middot; Post-Bootcamp Nurture</div>
+<h3>The 14-day Warrior application sequence triggered by Day 2 attendance</h3>
+<p class="outcome">By the end of week 2, a 14-day email plus 3-SMS sequence is loaded in GHL, triggered the moment a ticket-holder enters the Bootcamp Day 2 Attended tag, with the Warrior application form pre-linked at touchpoints day 6, day 11, and day 14.</p>
+<p>Day 1 recap + the one frame most attendees miss. Day 2 named-Warrior case study from the existing rodkhleif.com page. Day 4 the deal-flow problem the Warrior network solves. Day 6 application invite. Day 9 objection handler. Day 11 application invite plus a 48-hour intake-call slot. Day 14 close-loop plus move to quarterly nurture. Install window: 10 days script-to-live including Rod's review pass. Plugs into: Warrior Program application gate.</p>
+</div>
+<div class="pillar">
+<div class="pillar-num">Layer 04 &middot; Dedicated TOFU Pages</div>
+<h3>Five magnet landing pages plus five segmented per-magnet email sequences</h3>
+<p class="outcome">By the end of week 4, each of the five free magnets has its own dedicated landing page and a 5-to-7-email sequence over 14 days, with the late-funnel magnets (Cap Rate Calculator, Due Diligence Guide) ending at the Warrior application and the top-funnel magnets ending at the Bootcamp registration.</p>
+<p>Five single-purpose landing pages optimised for paid and organic traffic. Five GHL email sequences matched to the operator stage each magnet implies. Conversion tracking on each page with downstream attribution. Install window: 21 days for all five, sequenced as two per week. Plugs into: all five free magnets, then Bootcamp + Warrior.</p>
+</div>
+<div class="pillar">
+<div class="pillar-num">Layer 05 &middot; Traffic-Source Pages</div>
+<h3>Three dedicated capture pages tagged at the door by source</h3>
+<p class="outcome">By the end of week 1, /podcast-listener, /youtube-subscriber, and the IG-bio link page are live, each with a single primary CTA matched to where that traffic typically converts best, and each tagged in GHL by source so downstream nurture knows where the lead came from.</p>
+<p>Podcast listeners route to the Bootcamp directly. YouTube subscribers route to the Cap Rate Calculator. IG followers route to the Goal Setting Workshop. Each page opens with a one-line acknowledgment of where the visitor just came from, then a single ask matched to that source's typical conversion pattern. Install window: 7 days build-to-live for all three. Plugs into: Bootcamp + free magnets, with source-attributed downstream nurture.</p>
+</div>
+</div>
+<p class="work-note">Five layers. Sequenced sequentially: 6 to 7 weeks first-to-last. Run in parallel: 21 days, bounded by the longest single track. Single point of contact. Single accountability. No fragmented stack of a VSL writer plus a Typeform builder plus a GHL automator plus a landing-page designer learning your audience while billing you separately.</p>
+</div>
+</section>
+
+<section>
+<div class="container">
+<div class="section-eyebrow">About AG1</div>
+<h2 class="section-title">Solo, full-stack. <em>Multifamily-coaching context already loaded.</em></h2>
+<div class="founder-block">
+<div class="founder-text">
+<div class="name-loc">Andrei Givero &middot; Founder, AG1 Consulting &middot; United Kingdom</div>
+<h3>About AG1</h3>
+<div class="key-quote">"Rod owns the ladder. <em>AG1 builds the bridges between rungs.</em>"</div>
+<p>AG1 Consulting is a one-person full-stack marketing agency for coaches, course creators, and info-product operators. Over the past 18 months AG1 has generated seven figures in client revenue solo, including a single-client mid-six-figure result inside a 6-month window. The work is delivered through a revenue-share partnership model.</p>
+<p>Prior builds include the Hereafter Farms end-to-end monetisation system (Project Plan X), the Closers Circle Pro publishing partnership (Nate), and a series of multifamily-coaching funnel installs with operator-precedent context already loaded (Justin Freishtat capital-raise sibling, DJ Thielen RE-coaching sibling, Adam Bensman operator-precedent sibling).</p>
+<p class="key-statement">The Bootcamp is not the bottleneck. The Warrior offer is not the bottleneck. The bridge between an audience of 183K-plus on IG, 70K-plus on YouTube, and 20M-plus podcast downloads and those two rungs of the ladder is the bottleneck. The catalog above is what AG1 ships to close it.</p>
+<ul>
+<li>VSL funnels, webinar funnels, application funnels</li>
+<li>Landing pages, email sequences, SMS sequences</li>
+<li>Typeform scorecards with conditional logic and GHL routing</li>
+<li>Tech infrastructure connecting all of the above</li>
+<li>Revenue-share partnership model on qualifying installs</li>
+<li>Verified track record: seven figures in client revenue, 18 months solo</li>
+</ul>
+<span class="trust-badge">Solo Operator &middot; Full-Stack Install &middot; Single Point Of Contact</span>
+</div>
+</div>
+</div>
+</section>
+
+<section style="background:linear-gradient(180deg,transparent,rgba(201,151,58,0.05),transparent)">
+<div class="container">
+<div class="section-eyebrow">A Note On Receipts</div>
+<h2 class="section-title">The proof is in the prior installs, <em>not the page.</em></h2>
+<p class="section-intro">Below are verified AG1 client quotes from prior info-product and coaching-operator installs. None of these are Rod's results. Rod's results live on his own pages, his podcast, and the named-Warrior testimonials on rodkhleif.com.</p>
+<div class="receipts-wall">
+<div class="receipt">"Mid-six-figure result generated for one client inside a six-month window. Solo. Full-stack. Single point of contact through the whole install."<span class="name">Verified internal &middot; AG1 single-client result</span></div>
+<div class="receipt">"He is sharp, he is on time, he works quickly. If there is a problem, he has already solved it."<span class="name">Verified client quote &middot; multiple sources</span></div>
+<div class="receipt">"Seven figures in client revenue produced over the past 18 months. Hereafter Farms end-to-end monetisation system shipped from zero to live infrastructure in weeks."<span class="name">Verified internal &middot; AG1 18-month catalog</span></div>
+</div>
+<p class="receipts-note">All receipts above are AG1's record. Rod's record stays on his pages, his podcast, his Warrior testimonials. The point of this install is to route more of Rod's audience to Rod's results, not to overlay AG1's record on Rod's brand.</p>
+</div>
+</section>
+
+<section>
+<div class="container">
+<div class="section-eyebrow">FAQ</div>
+<h2 class="section-title">Common questions, <em>before the call.</em></h2>
+<div class="faq">
+<div class="faq-item"><h3>Is anything about the existing offer ladder changing?</h3><p>No. The Bootcamp stays. The Warrior Program stays. The five free magnets stay. The podcast stays. None of the offers are being repackaged, repriced, or restructured. The install adds five funnel layers on top of the ladder. Rod owns the offers. AG1 builds the connecting tissue.</p></div>
+<div class="faq-item"><h3>Who records the Bootcamp VSL?</h3><p>Rod. AG1 writes the script, the hooks, the proof beats, the storyboard, the CTA, and the recording direction. Rod records inside 72 hours of script approval, shoulders-up, single-camera, the same room he records the podcast from. AG1 handles the editing, the embed, and the placement above the form.</p></div>
+<div class="faq-item"><h3>Does AG1 take over the GHL account?</h3><p>AG1 builds inside Rod's existing GHL workspace under a sub-user with edit access scoped to the five workflows above, the tag schema, and the Typeform integration. Nothing existing is touched without sign-off. Hand-back is full ownership at the end of the install.</p></div>
+<div class="faq-item"><h3>Why a scorecard between traffic and the Bootcamp?</h3><p>A first-time podcast listener and a Warrior-curious operator with 30 doors currently hit the same Bootcamp CTA and land on the same email list. The scorecard routes both into the right downstream sequence based on capital, timeline, current portfolio, and W2 status. Sixty seconds. Three downstream paths. Each one matched to where the operator actually is.</p></div>
+<div class="faq-item"><h3>What does this cost?</h3><p>The install is delivered through a revenue-share partnership model. Structure is walked through on the first call. Pricing tier sits in the range typical for full-stack funnel-infrastructure builds with single-point-of-contact accountability and a defined install window.</p></div>
+<div class="faq-item"><h3>What if Rod prefers to hand off pieces in-house?</h3><p>The current team is configured for content output, panel coordination, Bootcamp event production, and Warrior coaching. None of those roles maps to funnel infrastructure as a primary scope. The install is faster handed off than added to existing JDs. If specific pieces are better kept in-house (recording, brand voice review, podcast outros) those stay with the existing team and AG1 wraps around them.</p></div>
+<div class="faq-item"><h3>What is the realistic install window?</h3><p>Sequenced sequentially: 6 to 7 weeks first-to-last. Run in parallel: 21 days, bounded by the longest single track (the dedicated TOFU pages plus segmented nurture). The first measurable change live above the Bootcamp form is the VSL at the end of week 2.</p></div>
+<div class="faq-item"><h3>What if the Bootcamp on June 13-14, 2026 is too soon for the full install?</h3><p>The VSL above the registration form is the single fastest-shipping layer that lifts every downstream Bootcamp metric. The scorecard ships in 7 days. Those two layers can be live before the June 13-14 cohort. The remaining three layers ship into the next Bootcamp cycle.</p></div>
+<div class="faq-item"><h3>Why an application instead of a direct booking link?</h3><p>The application is short. It sits above so Rod and Andrei see context, scope, and timing before the call. No setter calls. No back-and-forth. Approved applicants get a calendar slot directly.</p></div>
+</div>
+</div>
+</section>
+
+<section id="enrol" style="background:linear-gradient(180deg,transparent,rgba(201,151,58,0.05),transparent)">
+<div class="container-narrow">
+<div class="section-eyebrow">Start The Install</div>
+<h2 class="section-title">Short application. Reviewed inside 48 hours.</h2>
+<p class="section-intro">If the catalog above maps to a real bottleneck in the current pipeline, the application starts the conversation. Direct review on submit. No setter calls.</p>
+<div class="form-frame">
+<h3>Bootcamp Funnel Install &middot; Application</h3>
+<p>Short form, reviewed inside 48 hours.</p>
+<div data-tf-live="uTtFirS4"></div>
+<noscript><iframe src="https://form.typeform.com/to/uTtFirS4" class="typeform-iframe" title="Bootcamp Funnel Install Application"></iframe></noscript>
+</div>
+</div>
+</section>
+
+<section>
+<div class="container-narrow">
+<div class="final-cta-section">
+<h2>Same offers. Same audience. Same Bootcamp. <em>The pipeline that connects them is the build.</em></h2>
+<p>Application is short. After you submit, the application gets reviewed and approved applicants receive a calendar slot directly. No setter calls. No back-and-forth.</p>
+<a href="#enrol" class="cta-primary">Apply To Start</a>
+<p class="application-note">Short form &middot; Reviewed inside 48 hours</p>
+<p class="tagline">Rod owns the ladder. <em>AG1 builds the bridges.</em></p>
+</div>
+</div>
+</section>
+
+<footer>
+<div class="container">
+<p class="footer-meta">Bootcamp Funnel Install &middot; Built for Rod Khleif by AG1 Consulting &middot; 2026</p>
+<p class="footer-disclaimer">Sample landing page built by AG1 Consulting. Final install scope, brand palette, and revenue-share structure locked with Rod on day one. Not investment advice. Results vary by deal flow, market, and operator execution.</p>
+</div>
+</footer>
+
+<script src="//embed.typeform.com/next/embed.js"></script>
+</body>
+</html>
